@@ -1,73 +1,79 @@
-# info_201_AB05
+# **info_201_AB05**
 
-## Project Code names
-FoComp Save the Planet
+## **Project Code Names**
+_**FoComp Save the Planet**_
 
-## Project title
-Food Consumption and related Greenhouse Gas Emissions
+## **Project Title**
+_**Food Consumption and related Greenhouse Gas Emissions**_
 
-## Team member names
-- Bryan Phan - Bphan23@uw.edu
-- Sun Park- sungcp@uw.edu
-- Graeme Vissers - gvissers@uw.edu
-- Lauren Ng - lng22@uw.edu
+## **Team Member Names**
+- _**Bryan Phan**_ - Bphan23@uw.edu
+- _**Sun Park**_ - sungcp@uw.edu
+- _**Graeme Vissers**_ - gvissers@uw.edu
+- _**Lauren Ng**_ - lng22@uw.edu
 
-## Affiliation
-Info-201 technical Foundations of Informatics The Information School
+## **Affiliation**
+_**Info-201 technical Foundations of Informatics The Information School
 University of Washington
-Autumn 2019
+Autumn 2019**_
 
-## Problem situation
-Greenhouse gas emissions based on diet
+## **Problem Situation**
+_**The food and agriculture sector contributes a significant portion of global greenhouse gas emissions. As greenhouse gas emissions has continued to proliferate, there has been an acceleration towards catastrophic global warming. The advocacy of convenience, coupled with the continual advancements in technology have allowed for a culture of complacency. It is an ethical issue to consume without recognition of ones impact. Despite this, a lack of financial motivation for both producers and consumers in the market will prevent change.**_
 
-### What is the problem? Why does it matter?
-Greenhouse emissions is on the rise. And food/agriculuture contributes a significant portion to the total emissions. There a lot of people who change their diets based on enviornmental emissions. Individual decisions on food diets may not be substantiated by data.
+## **What Is The Problem?**
+_**As the population of the world increases and food consumption habits remain stagnant, the amount of preventable greenhouse gases produced by the food and agriculture sector becomes staggering. Superfluous amounts of greenhouse gases are generated due to massive food waste, excessive consumption of livestock, and the conversion of non-agricultural lands to agricultural land.[5] The extremely high consumption of red-meat in particular is a keystone issue. There are excessive inefficiencies throughout the chain of production due to red-meat consumption.**_
 
-### Stakeholders
-Both consumers and producers (aka every single person alive)
+## **Why Does It Matter?**
+_**The proliferation of gases will accelerate the progress towards the brink of disaster due to climate change. Global warming could radically change weather patterns, coastlines, and ultimately degrade the standard of living across the globe. The obvious impact of global warming would be a general increase in the mean temperature across the globe. This impact itself is very dangerous due to changes in precipitation, causing mass droughts and heatwaves in many areas. This would also lead to the rise in sea level, increase in hurricane intensity, and displacement along coastlines.**_
 
-### How will it be addressed? Research questions
+## **How It Will Be Addressed?**
+_**A reduction in food waste and focusing on eating low on the food chain would be a necessary step towards sustainable living. A long term solution begins with a recognition and adaptation of the human diet, requiring a transition towards a largely plant-based diet with small allowances. A data-based analysis and clear visual approach would be a powerful method of promoting adoption by a general population. Simplicity and instructional guidance are key methods of changing population behavior.**_
 
-### Setting
-This is an issue that exists everywhere but we are thinking of just analyzing the United States for now
+## **Research Questions**
+_**1. What is the status of our current food consumption with regards to environmental impact?**_
 
-### Values and Tensions in play
-Financial cost of food for consumer and producers
-impact of global warming and the land that produces the food
+_**2. What is the optimal diet to reduce greenhouse gas emissions?**_
 
-### policy and ethic elements
-potential use for labeling products that are based on emissions
+## **Possible Data Set**
+#### **Dataset 1**
+_**Systematic review of greenhouse gas emissions for different fresh food categories**_
+https://reader.elsevier.com/reader/sd/pii/S0959652616303584?token=C1B9682ECFDECE53AECCB06CB4D6BEBC25A4050980D1CB8ED13C2C6C5D6D0D4D452BBE5DA18E8473B6D25EC6DF229AC9
+_**This dataset provides a list of different types of food and each of their global warming
+potentials (GWPs). A food's GWP is determined by the amount of carbon dioxide equivalents
+it emits when consumed. The datset contains information on flours, grains, pulses, nuts, dairy,
+meat, fruits, and vegetables and is compiled in the afformentioned article by Stephen Clune,
+Enda Crossin, and Karli Verghese.
+No. Observations: 1732
+No. Attributes: 10**_
 
-### Problem: Food contributes a big portion of greenhouse gas emissions
+#### **Dataset 2**
+_**Greenhouse gas emissions by sector**_
+https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions
+_**Our World In Data provides a detailed and thorough analysis of total greenhouse gas (GHG)
+emissions by-sector for nearly every country in the world between 1961 and 2014. We plan
+to use this data as a way of visualizing emissions from agriculture for each country. GHG
+emissions are calculated as CO2 equivalents.
+No. Observations: 13953
+No. Attributes: 12**_
 
-## Why does it matter???
-Global warming is bad ... duh...
-heavily impact the food industry
-species are going extinct
-earth is going to be a lot warmer
-
-## how we will address Problem
-reccomend diets that will help reduce greenhouse gas emissions
-backed up by Data. Could be implemented by the FDA or department of agriculture by providing reliable food products so that consumers are made aware of their carbon footprints.
-
-# What is our current food consumpution looking like?
-#  What is the optimal diet to reduce greenhouse gas Emissions?
-
-# possible data set
-
-## Information Visualizations
-Visualizations presents an accessible way to display our data and gain a grasp on big data. For our research question, we believe that our message would be be conveyed by displaying statistics of each country using color codes. And having a bar graph that would compare different diets. 
+## **Information Visualizations**
+_**Visualizations presents an accessible way to display our data and gain a grasp on big data. For our research question, we believe that our message would be be conveyed by displaying statistics of each country using color codes. And having a bar graph that would compare different diets.**_
 
 ![CO2 Emissions](https://edgar.jrc.ec.europa.eu/booklet2017/GHG_per_capita_2012.png)
-Figure 1. This graphic display of the world displays the CO2 emissions of each country. For our project, we hope to do something similar where we display the country's diets on the map. (European Union Joint Research Centre) [1]
+_**Figure 1. This graphic display of the world displays the CO2 emissions of each country. For our project, we hope to do something similar where we display the country's diets on the map. (European Union Joint Research Centre) [1]**_
 
 ![US consumption recommendation](https://www.ers.usda.gov/webdocs/charts/58333/food-availability_fig06-2-_450px.png?v=8730.8)
-Figure 2. This interactive graphic allows users to compare and contrast different years. In our project, we would like to implement something similar when comparing various diets. (Source: USDA) [2]
+_**Figure 2. This interactive graphic allows users to compare and contrast different years. In our project, we would like to implement something similar when comparing various diets. (Source: USDA) [2]**_
 
-# team collaboration
-(whoever is gonna work on this should add a little more....)
-Every Thursday from 10:30-12:30.
+## **Team Collaboration**
+_**Meet every Thursday from 10:30-12:30 because this is the only time that works for all of us. We will separate the work equally and based off of everyones strength. Everyone will have their roles and involvement in this project.**_
 
-# References
-[1] Fossil CO2 and GHG Emissions of All World Countries, 2017, edgar.jrc.ec.europa.eu/overview.php?v=CO2andGHG1970-2016and/dst=GHGpc.
+## **References**
+_**[1] Fossil CO2 and GHG Emissions of All World Countries, 2017, edgar.jrc.ec.europa.eu/overview.php?v=CO2andGHG1970-2016and/dst=GHGpc.
 [2] U.S. Diets Are out of Balance with Federal Recommendation, www.ers.usda.gov/data-products/chart-gallery/gallery/chart-detail/?chartId=58334.
+[3] Greenhouse gas emissions by sector,**_
+https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions
+_**[4] Systematic review of greenhouse gas emissions for different fresh food categories**_
+https://reader.elsevier.com/reader/sd/pii/S0959652616303584?token=C1B9682ECFDECE53AECCB06CB4D6BEBC25A4050980D1CB8ED13C2C6C5D6D0D4D452BBE5DA18E8473B6D25EC6DF229AC9
+_**[5] Eating meat has 'dire consequences for the planet, says report**_
+https://www.nationalgeographic.com/environment/2019/01/commission-report-great-food-transformation-plant-diet-climate-change/
