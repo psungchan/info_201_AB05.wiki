@@ -75,70 +75,19 @@ We would like to thank Dr. David Hendry and the Teaching Staff, especially Jeeyo
 
 #### ** Appendix 1: Data Dictionary ** 
 Our data set consists of various variables that describe various foods. Many of these variables pertain to environmental impacts such as greenhouse gases, and water withdrawal. 
-
-Variable Name
-Description
-Data Type
-Measurement Type
-dataset
-product
-Name of the food product (ie: rice, tofu, apples)
-string
-Nominal 
-simple_ghg_food
-GHG emissions
-The number of CO2 produced for every kilogram of the product. 
-Number (decimal)
-Interval
-simple_ghg_food
-Freshwater Withdrawals
-The number of waters, in liters needed for every kilogram of the product
-Number (decimal)
-Interval
-simple_ghg_food
-Food Type
-Type of food (broad, like beef, milk etc)
-string
-Nominal
-GHG_Foods_Global
-Year of Study
-Year the study was done
-Number (integer)
-Interval
-GHG_Foods_Global
-kg CO2-eq/kg produce
-
-
-Amount of Co2 produced in kg for every kg of produce made
-Number (decimal)
-Interval
-GHG_Foods_Global
-Reference
-Study the data is retrieved from
-string
-Nominal
-GHG_Foods_Global
-Product
-Name of food product
-string
-Nominal
-recipe_calculations
-Mass FU
-Weight or size of product in (kg or L)
-Number (integer)
-interval
-recipe_calculations
-Product Emissions
-Kg of CO2
-Number (integer)
-Interval
-recipe_calculations
-Hamburger Total
-Breakdown of how much CO2 is utilized for each product 
-Number (decimal)
-Interval
-recipe_calculations
-
+| Variable Name           | Description                                                              | Data Type        | Measurement Type | Data Set            |
+|-------------------------|--------------------------------------------------------------------------|------------------|------------------|---------------------|
+| Product                 | Name of the food product (ie: rice, tofu, apples)                        | string           | Nominal          | simple_ghg_food     |
+| GHG Emissions           | The number of CO2 produced for every kilogram of the product.            | Number (decimal) | Interval         | simple_ghg_food     |
+| Freshwater Withdrawals  | The number of waters, in liters needed for every kilogram of the product | Number (decimal) | Interval         | simple_ghg_food     |
+| Food Type               | Type of food (broad, like beef, milk etc)                                | string           | Nominal          | GHG_Foods_Global    |
+| Year of Study           | Year the study was done                                                  | Number (Integer) | Interval         | GHG_Foods_Global    |
+| kg Co2-eq/kg produce    | Amount of Co2 produced in kg for every kg of produce made                | Number (decimal) | Interval         | GHG_Foods_Global    |
+| reference               | Study the data is retrieved from                                         | string           | Interval         | GHG_Foods_Global    |
+| product                 | Name of food product                                                     | string           | Interval         | recipe_calculations |
+| Mass FU                 | Weight or size of product in (kg or L)                                   | Number (Integer) | Interval         | recipe_calculations |
+| Product Emissions       | Kg of CO2                                                                | Number (Integer) | Interval         | recipe_calculations |
+| Hamburger Total         | Breakdown of how much CO2 is utilized for each product                   | Number (decimal) | Interval         | recipe_calculations |
 #### ** Appendix 2: Reflections ** 
 
 ##### Lauren: 
